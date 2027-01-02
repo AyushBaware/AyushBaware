@@ -104,7 +104,7 @@ def leetcode_card(data, c):
         share = solved[level] / max(solved["All"], 1)
         body += text(310, y + 5, level, c["ink"])
         body += f'<rect x="390" y="{y - 4}" width="380" height="10" rx="5" fill="{c["line"]}"/>'
-        body += f'<rect x="390" y="{y - 4}" width="{max(10, 380 * share):.0f}" height="10" rx="5" fill="{colour}"/>'
+        body += f'<rect x="390" y="{y - 4}" width="{380 * share:.0f}" height="10" rx="5" fill="{colour}"/>'
         body += text(864, y + 5, solved[level], c["ink"], anchor="end")
     return wrap(142, c, body, f"{solved['All']} LeetCode problems solved")
 
